@@ -1,10 +1,16 @@
 # Repli Roadmap
 
-## Vision
+> Build the world's smartest AI-powered reputation management platform for small and medium-sized businesses.
 
-Build the world's smartest AI-powered reputation management platform for small and medium-sized businesses.
+---
 
-Our mission is simple:
+# Product Vision
+
+Repli helps business owners understand customer feedback without reading every review.
+
+Business owners should know exactly what requires attention in less than 30 seconds every morning.
+
+Our mission:
 
 **Never miss the reviews that matter.**
 
@@ -12,51 +18,48 @@ Our mission is simple:
 
 # Product Strategy
 
-Repli is not just another review management tool.
+Repli is not another review dashboard.
 
-It is an AI Business Assistant that helps business owners:
+Repli is an AI assistant.
 
-- Monitor customer feedback
-- Respond faster
-- Improve customer satisfaction
-- Increase ratings
-- Grow their business
+Instead of displaying reviews, it surfaces:
 
-Every feature should support one of these goals.
+- What happened
+- Why it matters
+- What should be done next
+
+Everything else should be automated.
+
+---
+
+# Development Philosophy
+
+Ship fast.
+
+Iterate continuously.
+
+Keep the architecture simple.
+
+Build one excellent feature at a time.
+
+Mobile-first.
+
+AI-first.
 
 ---
 
 # MVP (Version 1.0)
 
-Goal:
+## Foundation
 
-Allow businesses to connect their Google Business Profile, receive intelligent AI analysis, reply to reviews efficiently, and gain actionable insights.
+- Project Setup
+- Authentication
+- Database
+- User Profiles
+- Business Profiles
+- Google Business Profile Connection
 
----
-
-## Authentication
-
-- Google OAuth
-- JWT Authentication
-- Refresh Tokens
-- User Profile
-- Secure Session Management
-
-Status:
-
-⬜ Not Started
-
----
-
-## Business Management
-
-- Connect Google Business Profile
-- Select Business
-- Business Settings
-- Business Profile
-- Disconnect Business
-
-Status:
+Status
 
 ⬜ Not Started
 
@@ -64,19 +67,19 @@ Status:
 
 ## Review Synchronization
 
-- Fetch Reviews
-- Sync New Reviews
-- Update Existing Reviews
-- Background Sync
-- Retry Failed Syncs
+- Google Review Sync
+- Automatic Background Sync
+- Review Storage
+- Duplicate Detection
+- Retry Logic
 
-Status:
+Status
 
 ⬜ Not Started
 
 ---
 
-## AI Review Analysis
+## AI Analysis
 
 Each review receives:
 
@@ -84,27 +87,46 @@ Each review receives:
 - Priority Score
 - AI Summary
 - Suggested Reply
-- Confidence Score
-- Tags
 - Topics
+- Keywords
+- Confidence Score
 
-Status:
+Status
 
 ⬜ Not Started
 
 ---
 
-## AI Inbox
+## AI Inbox (Primary Feature)
 
-Display only:
+Instead of showing every review:
+
+Display
 
 - Critical Reviews
 - Exceptional Reviews
 - Trending Complaints
 - Pending Replies
-- Recently Auto-Replied Reviews
+- Recently Auto-Replied
 
-Status:
+Status
+
+⬜ Not Started
+
+---
+
+## Dashboard
+
+Widgets
+
+- AI Reputation Score
+- Rating
+- Reviews Requiring Attention
+- AI Summary
+- Recent Reviews
+- Weekly Trends
+
+Status
 
 ⬜ Not Started
 
@@ -113,32 +135,13 @@ Status:
 ## Review Management
 
 - View Review
-- Edit Reply
 - AI Reply
-- Regenerate Reply
-- Translate Reply
-- Post Reply to Google
+- Edit Reply
+- Regenerate
+- Translate
+- Post Reply
 
-Status:
-
-⬜ Not Started
-
----
-
-## Dashboard
-
-Widgets:
-
-- Average Rating
-- Reputation Score
-- AI Inbox
-- Weekly Trends
-- Review Analytics
-- Top Compliments
-- Top Complaints
-- Response Rate
-
-Status:
+Status
 
 ⬜ Not Started
 
@@ -146,62 +149,70 @@ Status:
 
 ## Notifications
 
-Notify only for:
+Notify only:
 
 - Critical Reviews
 - Exceptional Reviews
-- Trending Issues
 - Rating Drops
+- Trending Issues
 
-Status:
-
-⬜ Not Started
-
----
-
-## Reports
-
-Daily Summary
-
-Weekly Summary
-
-Monthly Summary
-
-Status:
+Status
 
 ⬜ Not Started
 
 ---
 
-## Analytics
+# Mobile First
 
-Charts
+Every feature must be designed for mobile before desktop.
 
-Rating Trend
+Requirements
 
-Review Volume
+Responsive
 
-Sentiment Trend
+Touch Friendly
 
-Top Topics
+Bottom Navigation
 
-Status:
+Swipe Actions
 
-⬜ Not Started
+Large Touch Targets
+
+Fast Loading
+
+Thumb Friendly
+
+No horizontal scrolling
+
+The mobile experience should never feel like a compressed desktop website.
+
+---
+
+# Progressive Web App
+
+After MVP
+
+- Installable
+- Push Notifications
+- Offline Support
+- Splash Screen
+- Home Screen Icon
+
+Goal
+
+Feel like a native application.
 
 ---
 
 # Version 1.1
 
-Improve business intelligence.
+Business Intelligence
 
-Features:
-
-- AI Business Insights
-- Smart Search
-- Natural Language Queries
+- AI Insights
+- Weekly Reports
+- Monthly Reports
 - Business Health Score
-- Review Performance Dashboard
+- Smart Search
 
 ---
 
@@ -209,47 +220,40 @@ Features:
 
 Automation
 
-Features:
-
 - Auto Reply Rules
-- Smart Approval Workflow
+- Reply Templates
+- Approval Workflow
+- AI Reply Styles
 - Scheduled Replies
-- AI Reply Templates
-- Reply Tone Profiles
 
 ---
 
 # Version 1.3
 
-Multi Business
+Teams
 
-Features:
-
-- Multiple Businesses
-- Multiple Locations
 - Team Members
-- Roles & Permissions
-- Activity Timeline
+- Roles
+- Permissions
+- Activity History
 
 ---
 
 # Version 2.0
 
-AI Assistant
+AI Business Assistant
 
-Business owners can ask:
+Owners should ask:
 
-"What happened yesterday?"
+"What happened today?"
 
-"What are customers complaining about?"
+"What should I improve?"
 
-"Summarize this week's reviews."
+"What complaints increased?"
 
-"Why is my rating dropping?"
+"Which reviews deserve a reply?"
 
-"What should I improve first?"
-
-The AI assistant should answer using review data.
+The AI answers instantly.
 
 ---
 
@@ -257,203 +261,154 @@ The AI assistant should answer using review data.
 
 Advanced AI
 
-- Complaint Prediction
+- Fake Review Detection
+- Spam Detection
+- Competitor Analysis
 - Customer Satisfaction Trends
-- Review Categorization
-- Competitor Benchmarking
 - AI Recommendations
 
 ---
 
 # Version 3.0
 
-Omnichannel Reviews
+Omnichannel Reputation
 
 Support:
 
-- Google Reviews
-- Facebook Reviews
+- Google
+- Facebook
 - Yelp
 - TripAdvisor
 - Trustpilot
 - Booking.com
 - Airbnb
 - Amazon
-- Apple App Store
-- Google Play Store
+- App Store
+- Play Store
 
-One unified inbox for every review platform.
+One inbox.
 
----
-
-# Version 4.0
-
-Enterprise
-
-- White Label
-- Franchises
-- Multi-Tenant Support
-- API Access
-- SSO
-- Advanced Reporting
-- Custom Branding
+Every review platform.
 
 ---
 
-# Mobile Applications
+# Future Mobile Apps
 
-iOS
+After validating the product
 
-Android
+Develop
 
-Features:
+- iOS
+- Android
 
-- Push Notifications
-- AI Inbox
-- Reply Management
-- Dashboard
-- Reports
+using React Native.
 
----
-
-# AI Ideas Backlog
-
-- AI-generated social media posts from positive reviews
-- Detect fake reviews
-- Detect spam reviews
-- Competitor sentiment comparison
-- Monthly AI business report
-- Voice summary of reviews
-- AI-generated customer appreciation messages
-- AI-powered review translation
-- Suggested operational improvements
-- AI marketing campaign ideas based on customer feedback
+Reuse as much business logic as possible.
 
 ---
 
-# Technical Backlog
+# AI Backlog
 
-- Redis caching
-- Background job optimization
-- AI provider abstraction improvements
-- Better monitoring
-- Observability dashboards
-- API versioning enhancements
-- Performance tuning
-- Security hardening
+- AI Business Coach
+- AI Marketing Ideas
+- AI Social Media Posts
+- AI Monthly Reports
+- AI Voice Summary
+- AI Customer Insights
+- AI Review Clustering
+- AI Churn Detection
 
 ---
 
-# Nice-to-Have Features
+# Nice to Have
 
-- Dark Mode customization
-- Keyboard shortcuts
-- Bulk reply management
-- Saved reply templates
-- Export to PDF
-- Export to Excel
-- Email digest customization
-- Slack notifications
-- Microsoft Teams integration
-- WhatsApp alerts
+- Dark Mode
+- Keyboard Shortcuts
+- Bulk Replies
+- Saved Templates
+- PDF Reports
+- CSV Export
+- Email Digests
+- Slack
+- WhatsApp
 
 ---
 
 # Success Metrics
 
-Track:
+Track
 
-- Businesses onboarded
-- Connected Google Business Profiles
-- Reviews processed
-- AI replies generated
-- AI replies approved
-- Average response time
-- Average business rating
-- Customer retention
-- Monthly active users
-- AI token usage
-- API response time
+Businesses
+
+Reviews
+
+AI Replies
+
+Response Time
+
+Review Rating
+
+Retention
+
+Monthly Active Users
+
+Daily Active Users
+
+AI Usage
+
+Push Notification Open Rate
 
 ---
 
 # Product Principles
 
-Every feature should:
+Every feature should
 
-- Save time
-- Reduce manual work
-- Improve customer engagement
-- Increase review response rate
-- Improve business reputation
-- Be simple to understand
-- Feel intelligent
+Save Time
 
-If a feature does not support these principles, reconsider whether it belongs in Repli.
+Reduce Manual Work
+
+Increase Customer Satisfaction
+
+Improve Reputation
+
+Feel Intelligent
+
+Work Beautifully on Mobile
 
 ---
 
 # Long-Term Vision
 
-Repli should become the AI operating system for business reputation management.
+Repli becomes the operating system for customer reputation management.
 
-A business owner should be able to open Repli for 30 seconds each morning and immediately know:
+Every morning, a business owner opens Repli for less than one minute and immediately understands:
 
 - What happened yesterday
-- Which reviews need attention
-- What customers love
-- What customers dislike
-- What actions should be taken today
+- Which reviews matter
+- What customers are saying
+- What actions should be taken
 
-Everything else should be automated by AI.
-
----
-
-# Release Strategy
-
-## Phase 1 (MVP)
-
-- Authentication
-- Google Business Profile integration
-- Review synchronization
-- Dashboard
-- AI analysis
-- AI Inbox
-- Manual replies
-
-## Phase 2
-
-- Analytics
-- Notifications
-- Weekly reports
-- AI insights
-
-## Phase 3
-
-- Multi-location support
-- Teams
-- Automation
-- Smart workflows
-
-## Phase 4
-
-- Omnichannel review management
-- AI assistant
-- Enterprise features
-- Mobile applications
+Everything else happens automatically.
 
 ---
 
 # Definition of MVP Success
 
-The MVP is successful when a business owner can:
+A business owner should be able to:
 
-1. Sign in with Google.
-2. Connect a Google Business Profile.
-3. Automatically sync reviews.
-4. See an AI-prioritized inbox.
-5. Reply to important reviews from Repli.
-6. Receive meaningful AI insights.
-7. Save time while improving customer engagement.
+✓ Sign in
 
-If these seven goals are achieved, Repli delivers its core value.
+✓ Connect Google Business Profile
+
+✓ Automatically sync reviews
+
+✓ Receive AI prioritization
+
+✓ Reply to reviews
+
+✓ Receive AI insights
+
+✓ Use the application comfortably on a mobile phone
+
+If all seven are true, the MVP is successful.

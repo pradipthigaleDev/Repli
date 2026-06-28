@@ -1,99 +1,131 @@
 # Repli - Product Vision
 
-## About
-
-Repli is an AI-powered reputation management platform that helps small and medium-sized businesses manage their online reputation without spending hours reading and responding to customer reviews.
-
-Repli integrates with Google Business Profile and intelligently identifies the reviews that require business owner attention.
-
-Instead of reading every review, business owners receive an AI-curated inbox highlighting only the reviews that matter.
+> **Never miss the reviews that matter.**
 
 ---
 
+# About Repli
+
+Repli is an AI-powered Reputation Assistant for Small Businesses that helps **small and medium-sized businesses (SMBs)** manage their online reputation effortlessly.
+
+Business owners don't have time to read hundreds of customer reviews every month.
+
+Instead of displaying every review, Repli intelligently identifies the reviews that actually matter, drafts AI-powered responses, and provides actionable business insights that help improve customer satisfaction and business reputation.
+
+Repli transforms customer reviews into business intelligence.
+
+---
+
+## Mobile First Philosophy
+
+Repli is designed primarily for mobile users.
+
+Business owners spend most of their day away from a desk.
+
+Every feature must be designed for mobile first and then enhanced for tablet and desktop.
+
+The mobile experience is the primary experience.
+
 # Mission
 
-Help every small business maintain an excellent online reputation using AI.
+Help every small business build and maintain an exceptional online reputation using AI.
 
 ---
 
 # Vision
 
-Become the operating system for customer reputation management.
+Become the AI operating system for business reputation management.
 
-Businesses should be able to manage reviews, customer sentiment, reputation, and customer engagement from one intelligent platform.
+Business owners should be able to open Repli for 30 seconds every morning and immediately know:
 
----
+- What happened yesterday
+- Which reviews need attention
+- What customers love
+- What customers dislike
+- What actions should be taken today
 
-# Tagline
-
-Never miss the reviews that matter.
-
----
-
-# Problem Statement
-
-Business owners receive dozens or hundreds of reviews every month.
-
-Most review management tools simply list reviews.
-
-Business owners don't know:
-
-- Which review deserves immediate attention
-- Which customer should receive a personal reply
-- What recurring issues customers are reporting
-- Which operational improvements would increase ratings
-
-Reading every review wastes valuable time.
+Everything else should be automated.
 
 ---
 
-# Solution
+# Product Philosophy
 
-Repli automatically:
+Traditional review management software shows every review.
 
-- Collects reviews
-- Analyzes every review using AI
-- Detects sentiment
-- Calculates priority
-- Generates intelligent replies
-- Notifies owners only when necessary
-- Provides actionable business insights
+Repli is different.
+
+Instead of asking:
+
+> "What reviews do I have?"
+
+Repli answers:
+
+> "What should I do today?"
+
+Our AI decides what deserves attention.
+
+Everything else happens automatically.
 
 ---
 
 # Target Users
 
-Small and Medium Businesses including:
+Repli is designed for businesses that receive customer reviews online.
+
+Examples include:
 
 - Restaurants
-- Cafes
+- Cafés
 - Hotels
+- Salons
 - Clinics
 - Hospitals
-- Salons
+- Dental Practices
 - Retail Stores
 - Grocery Stores
 - Automotive Businesses
-- Car Dealers
+- Car Service Centers
+- Real Estate Agencies
 - Fitness Centers
 - Educational Institutes
-- Home Services
 - Travel Agencies
-- Real Estate
+- Home Service Providers
 - Consultants
-- Professional Services
+- Professional Service Businesses
+- Franchises
+- Multi-location Businesses
 
-Any business with a Google Business Profile.
+Any business with a Google Business Profile should be able to use Repli.
 
 ---
 
-# Core Philosophy
+# Problems We Solve
 
-Business owners should not manage reviews.
+Business owners often:
 
-They should manage only the reviews that require their attention.
+- Don't have time to read every review.
+- Miss critical customer complaints.
+- Forget to respond to important reviews.
+- Reply too late.
+- Don't understand customer trends.
+- Don't know which operational issues are hurting ratings.
 
-Everything else should be automated.
+Reading every review is not scalable.
+
+---
+
+# Our Solution
+
+Repli automatically:
+
+- Synchronizes Google reviews.
+- Analyzes every review using AI.
+- Detects customer sentiment.
+- Assigns a priority score.
+- Suggests intelligent replies.
+- Notifies owners only when necessary.
+- Tracks recurring issues.
+- Generates actionable business insights.
 
 ---
 
@@ -101,62 +133,48 @@ Everything else should be automated.
 
 ## Google Business Profile Integration
 
-- Connect Google Account
-- Connect Multiple Businesses
-- Sync Reviews
-- Sync Ratings
-- Sync Replies
+- Secure Google Authentication
+- Connect one or multiple businesses
+- Automatic review synchronization
+- Reply directly from Repli
 
 ---
 
 ## AI Review Analysis
 
-Each review receives:
+Every review receives:
 
 - Sentiment
-- AI Summary
-- AI Reply
-- Priority Score
+- Priority Score (0–100)
 - Confidence Score
+- AI Summary
 - Topics
 - Keywords
-- Tags
-
----
-
-## Smart Notifications
-
-Notify owners only for:
-
-- Critical Reviews
-- Exceptional Reviews
-- Trending Complaints
-- Rating Drops
-- Reviews requiring approval
+- Suggested Reply
 
 ---
 
 ## AI Inbox
 
-Instead of showing every review, show:
+This is Repli's primary feature.
 
-Today's Attention
+Instead of showing every review, the AI Inbox displays:
 
-Critical Reviews
+- 🚨 Critical Reviews
+- 🎉 Exceptional Reviews
+- 📈 Trending Complaints
+- ⏳ Pending Replies
+- 🤖 Recently Auto-Replied Reviews
 
-Exceptional Reviews
-
-Pending Replies
-
-Trending Complaints
-
-Completed Auto Replies
+Business owners should be able to complete their daily review tasks from this screen.
 
 ---
 
 ## AI Reply Assistant
 
-Generate replies in multiple tones:
+Generate personalized replies.
+
+Support multiple reply styles:
 
 - Friendly
 - Professional
@@ -166,266 +184,261 @@ Generate replies in multiple tones:
 - Short
 - Detailed
 
-Owner can:
+Allow users to:
 
-Approve
-
-Edit
-
-Regenerate
-
-Translate
-
-Post
+- Edit
+- Regenerate
+- Translate
+- Improve Tone
+- Approve
+- Post
 
 ---
 
-## Business Insights
+## Smart Notifications
 
-Daily Summary
-
-Weekly Summary
-
-Monthly Report
+Notify users only when necessary.
 
 Examples:
 
-Customers loved your staff.
+- Critical reviews
+- Exceptional reviews
+- Sudden rating drops
+- Repeated complaints
+- Trending customer issues
 
-Parking complaints increased 18%.
-
-Waiting time improved.
-
-Response rate reached 97%.
+Avoid notification fatigue.
 
 ---
 
-## Reputation Score
+## Business Dashboard
 
-AI calculates overall business reputation using:
+The dashboard should immediately answer:
 
-Average Rating
+"What should I focus on today?"
 
-Sentiment
+Widgets include:
 
-Review Frequency
+- AI Reputation Score
+- Average Rating
+- Reviews Requiring Attention
+- Response Rate
+- Weekly Trends
+- AI Summary
+- Recent Reviews
+- Trending Topics
 
-Response Rate
+---
 
-Customer Satisfaction
+## AI Business Insights
 
-Complaint Trends
+Daily
+
+Weekly
+
+Monthly
+
+Examples:
+
+Customers love your staff.
+
+Waiting time complaints increased 22%.
+
+Customers frequently mention parking.
+
+Food quality improved compared to last month.
+
+Suggested action:
+
+Add another cashier during lunch hours.
 
 ---
 
 ## Smart Search
 
-Examples
+Business owners can ask:
 
-Show reviews mentioning parking.
+Show complaints about parking.
 
-Show complaints about delivery.
+Show reviews mentioning delivery.
 
-Show positive reviews about customer service.
+Summarize reviews from last week.
 
-Summarize reviews from last month.
-
----
-
-# Future Features
-
-Multi-location
-
-Team Members
-
-Approval Workflow
-
-WhatsApp Notifications
-
-Slack
-
-Email Reports
-
-Competitor Analysis
-
-Review Analytics
-
-AI Chat Assistant
-
-Social Media Content Generator
-
-White Label
-
-Mobile Apps
-
----
-
-# Success Metrics
-
-Increase review response rate.
-
-Reduce owner response time.
-
-Improve average business rating.
-
-Reduce negative review impact.
-
-Increase customer engagement.
-
----
-
-# MVP Scope
-
-Authentication
-
-Business Connection
-
-Review Synchronization
-
-Dashboard
-
-AI Inbox
-
-Review Details
-
-AI Replies
-
-Notifications
-
-Settings
-
----
-
-# Long-Term Vision
-
-Repli should eventually support:
-
-Google Reviews
-
-Facebook Reviews
-
-TripAdvisor
-
-Yelp
-
-Amazon
-
-App Store
-
-Play Store
-
-Trustpilot
-
-Booking.com
-
-Airbnb
-
-The goal is one dashboard for all customer feedback.
-
----
-
-# Design Principles
-
-Simple
-
-Fast
-
-Minimal
-
-Professional
-
-Modern
-
-AI-first
-
-Mobile-first
-
-Accessible
-
-Scalable
+What do customers think about pricing?
 
 ---
 
 # Product Principles
 
-Do not overwhelm users.
+Every feature should:
 
-Surface only meaningful information.
+Save time.
 
-Automate repetitive tasks.
+Reduce manual work.
 
 Provide actionable insights.
 
-Use AI to save time, not create more work.
+Be understandable within seconds.
 
-Every screen should answer:
+Feel intelligent.
 
-"What should I do next?"
+Require minimal learning.
 
 ---
 
-# Development Roadmap
+# User Experience Principles
 
-Phase 1
+Business owners are busy.
 
-Authentication
+Every screen should answer three questions:
 
-Business Connection
+What happened?
 
-Dashboard
+What requires my attention?
 
-Google Integration
+What should I do next?
 
-Review Sync
+Nothing else matters.
 
-AI Analysis
+---
 
-AI Inbox
+# MVP Scope
 
-Reply Management
+Version 1 should include:
 
-Phase 2
+- User Authentication
+- Business Connection
+- Google Review Synchronization
+- AI Review Analysis
+- AI Inbox
+- Dashboard
+- Review Management
+- AI Replies
+- Notifications
+- Settings
 
-Reports
+---
 
-Analytics
+# Future Roadmap
 
-Search
+Future releases may include:
 
-Notifications
+- Multiple Locations
+- Team Collaboration
+- Role Management
+- Approval Workflows
+- AI Business Chat
+- Competitor Benchmarking
+- AI Marketing Suggestions
+- WhatsApp Notifications
+- Slack Integration
+- Email Digests
+- Mobile Applications
 
-Phase 3
+---
 
-Multiple Businesses
+# Supported Platforms
 
-Teams
+Initial Support
 
-Approval Workflow
+- Google Business Profile
 
-Phase 4
+Future Support
 
-Marketplace
+- Facebook Reviews
+- Yelp
+- TripAdvisor
+- Trustpilot
+- Booking.com
+- Airbnb
+- Amazon
+- Apple App Store
+- Google Play Store
 
-Integrations
+One unified reputation dashboard.
 
-White Label
+---
 
-Enterprise
+# Success Metrics
+
+Measure success by:
+
+- Businesses onboarded
+- Reviews processed
+- AI replies generated
+- Average response time
+- Review response rate
+- Customer satisfaction improvements
+- AI Inbox engagement
+- Monthly active users
+
+---
+
+# Design Philosophy
+
+Repli should feel:
+
+- Modern
+- Premium
+- Fast
+- Clean
+- Minimal
+- Intelligent
+
+Inspired by:
+
+- Linear
+- Vercel
+- Stripe
+- Notion
+- Raycast
+
+---
+
+# Technology Philosophy
+
+Build for simplicity.
+
+Prefer one modern full-stack codebase over multiple services until scaling demands otherwise.
+
+Use TypeScript across the entire application.
+
+Prioritize developer experience without sacrificing code quality.
+
+---
+
+# Long-Term Vision
+
+Repli is not just a review management platform.
+
+It is an AI business assistant.
+
+Eventually, Repli should help businesses:
+
+- Understand customer sentiment
+- Improve operations
+- Increase customer satisfaction
+- Grow revenue
+- Protect their online reputation
+
+Every feature should move Repli closer to becoming the AI operating system for business reputation management.
 
 ---
 
 # Definition of Success
 
-When a business owner opens Repli in the morning, they should immediately know:
+A business owner opens Repli each morning.
 
-What happened yesterday.
+Within 30 seconds, they know:
 
-Which reviews need attention.
+✅ What happened yesterday.
 
-Which customers deserve appreciation.
+✅ Which reviews require attention.
 
-Which operational issues need fixing.
+✅ What customers appreciate.
 
-What actions they should take today.
+✅ What customers are unhappy about.
 
-The dashboard should communicate this within 30 seconds.
+✅ What actions should be taken today.
+
+If Repli consistently provides these answers, it has achieved its mission.

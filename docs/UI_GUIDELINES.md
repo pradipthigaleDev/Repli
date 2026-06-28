@@ -1,40 +1,50 @@
-# Repli - UI & UX Guidelines
+# Repli - UI Guidelines
 
-# Design Philosophy
-
-Repli should feel like a premium SaaS product.
-
-Every screen should be clean, modern, simple, and focused.
-
-The UI should reduce cognitive load by showing only the information that matters.
-
-Users should always know what action to take next.
-
-Inspired by:
-
-- Linear
-- Stripe Dashboard
-- Vercel
-- Notion
-- Raycast
+> This document defines the design language and user experience principles for Repli.
+>
+> Every screen, component, and interaction must follow these guidelines.
 
 ---
 
-# Core Principles
+# Design Philosophy
 
-Simple over Complex
+Repli is a premium AI SaaS product.
 
-Minimal over Busy
+The interface should feel:
 
-Readable over Fancy
+- Calm
+- Intelligent
+- Minimal
+- Professional
+- Fast
 
-Fast over Heavy
+Avoid unnecessary visual noise.
 
-Useful over Decorative
+Users should understand every screen within **10 seconds**.
+
+---
+
+# Design Inspiration
+
+Our visual inspiration comes from:
+
+- Linear
+- Vercel
+- Stripe Dashboard
+- Notion
+- Raycast
+- GitHub
+- Resend
+
+Not from traditional CRMs.
+
+Avoid cluttered dashboards.
 
 ---
 
 # Brand Personality
+
+Repli should feel:
 
 Professional
 
@@ -42,13 +52,15 @@ Modern
 
 Trustworthy
 
-Intelligent
+Helpful
 
-Friendly
+Confident
+
+Elegant
 
 Minimal
 
-Premium
+Fast
 
 ---
 
@@ -58,11 +70,15 @@ Premium
 
 Blue
 
+```text
 #2563EB
+```
 
 Hover
 
+```text
 #1D4ED8
+```
 
 ---
 
@@ -70,7 +86,9 @@ Hover
 
 Green
 
+```text
 #22C55E
+```
 
 ---
 
@@ -78,7 +96,9 @@ Green
 
 Amber
 
+```text
 #F59E0B
+```
 
 ---
 
@@ -86,7 +106,9 @@ Amber
 
 Red
 
+```text
 #EF4444
+```
 
 ---
 
@@ -94,7 +116,9 @@ Red
 
 Sky
 
+```text
 #0EA5E9
+```
 
 ---
 
@@ -102,23 +126,33 @@ Sky
 
 Background
 
+```text
 #F8FAFC
+```
 
 Card
 
+```text
 #FFFFFF
+```
 
 Border
 
+```text
 #E5E7EB
+```
 
 Primary Text
 
+```text
 #111827
+```
 
 Secondary Text
 
+```text
 #6B7280
+```
 
 ---
 
@@ -126,23 +160,33 @@ Secondary Text
 
 Background
 
+```text
 #09090B
+```
 
 Card
 
+```text
 #18181B
+```
 
 Border
 
+```text
 #27272A
+```
 
 Primary Text
 
+```text
 #FAFAFA
+```
 
 Secondary Text
 
+```text
 #A1A1AA
+```
 
 ---
 
@@ -158,59 +202,45 @@ System UI
 
 ---
 
-Headings
+## Font Sizes
 
-Bold
+Hero
 
-Large
+48px
 
-Readable
+Page Title
 
----
+32px
+
+Section Title
+
+24px
+
+Card Title
+
+18px
 
 Body
 
-Medium weight
-
-Comfortable spacing
-
-Never smaller than 14px.
-
----
-
-# Border Radius
-
-Cards
-
 16px
 
-Buttons
+Small
+
+14px
+
+Caption
 
 12px
 
-Inputs
-
-12px
-
-Dialogs
-
-20px
+Never go below 12px.
 
 ---
 
-# Shadows
+# Spacing System
 
-Very subtle.
+Use an 8-point grid.
 
-Avoid heavy shadows.
-
-Cards should appear elevated without looking floating.
-
----
-
-# Spacing
-
-Use an 8px spacing system.
+Allowed spacing:
 
 8
 
@@ -226,155 +256,150 @@ Use an 8px spacing system.
 
 64
 
-Never use random spacing.
+96
+
+Never use arbitrary spacing.
 
 ---
 
-# Icons
+# Border Radius
 
-Use Lucide React.
+Buttons
 
-Consistent icon sizes.
+12px
 
-18px
+Inputs
+
+12px
+
+Cards
+
+16px
+
+Dialogs
 
 20px
 
-24px
+Badges
 
-No emoji inside the UI.
+9999px
+
+---
+
+# Shadows
+
+Very subtle.
+
+Use shadows to create depth, not decoration.
+
+Cards should feel elevated without floating.
 
 ---
 
 # Layout
 
-Sidebar
-
-Left navigation
-
-Collapsible
-
-Top Bar
-
-Search
-
-Notifications
-
-Profile
-
-Main Content
-
-Maximum width
+Maximum Content Width
 
 1440px
 
 Centered
 
-Plenty of whitespace.
+Generous whitespace
+
+Never stretch content across the entire screen.
 
 ---
 
-# Sidebar
+# Navigation
 
-Items
+Left Sidebar
 
-Dashboard
+Top Header
 
-AI Inbox
+Main Content
 
-Reviews
+Sidebar
 
-Businesses
+- Dashboard
+- AI Inbox
+- Reviews
+- Businesses
+- Analytics
+- Reports
+- Notifications
+- Settings
 
-Analytics
-
-Reports
-
-Notifications
-
-Settings
-
-Help
-
----
-
-# Dashboard
-
-The dashboard should answer one question:
-
-"What should I do today?"
-
-Top cards:
-
-Average Rating
-
-AI Reputation Score
-
-Reviews Needing Attention
-
-Response Rate
-
-Weekly Trend
+The sidebar should be collapsible.
 
 ---
 
-Below
+# Dashboard Philosophy
 
-AI Summary
+The dashboard should answer:
 
-Customers Loved
+**"What should I focus on today?"**
 
-Customers Complained About
+Not:
 
-Recent Reviews
+"What data do we have?"
 
-Review Trends
+Prioritize actions over statistics.
+
+---
+
+# Dashboard Layout
+
+Top Row
+
+- AI Reputation Score
+- Average Rating
+- Reviews Requiring Attention
+- Response Rate
+
+Middle
+
+- AI Summary
+- AI Inbox
+- Recent Reviews
+
+Bottom
+
+- Analytics
+- Trends
+- Complaints
+- Customer Insights
 
 ---
 
 # AI Inbox
 
-This is the heart of Repli.
+The AI Inbox is Repli's signature feature.
 
-Show only reviews that matter.
+This should be the first screen users check every morning.
 
-Groups:
+Display only:
 
-Critical Reviews
+🚨 Critical Reviews
 
-Exceptional Reviews
+🎉 Exceptional Reviews
 
-Trending Complaints
+📈 Trending Complaints
 
-Pending Replies
+⏳ Pending Replies
 
-Recently Auto-Replied
+🤖 Auto-Replied Reviews
 
-Each card should have:
+Every item should clearly answer:
 
-Priority Badge
+Why is this here?
 
-Business Name
-
-Rating
-
-AI Summary
-
-Suggested Action
-
-Buttons:
-
-Reply
-
-View
-
-Dismiss
+What should I do?
 
 ---
 
-# Review Details Page
+# Review Detail Screen
 
-Layout
+Display:
 
 Customer
 
@@ -388,19 +413,17 @@ AI Summary
 
 Priority Score
 
-Confidence
+Confidence Score
 
 Topics
 
 Suggested Reply
 
-Reply Editor
+Reply History
 
-History
+Actions:
 
-Actions
-
-Approve
+Reply
 
 Edit
 
@@ -408,73 +431,85 @@ Regenerate
 
 Translate
 
+Approve
+
 Post
+
+Everything should fit naturally without scrolling excessively.
 
 ---
 
 # Cards
 
-Cards should have:
+Cards should:
 
-Rounded corners
+Have consistent padding
 
-Subtle border
+Have rounded corners
 
-Soft shadow
+Use subtle borders
 
-Good spacing
+Use soft shadows
 
-Consistent padding
+Never appear crowded
 
-Cards should never feel crowded.
+Every card should have:
+
+Title
+
+Content
+
+Primary Action
+
+Optional Secondary Action
 
 ---
 
 # Buttons
 
-Primary
+Types
 
-Solid Blue
+Primary
 
 Secondary
 
-Gray Outline
-
-Danger
-
-Red
+Outline
 
 Ghost
 
-Transparent
+Danger
 
 Loading state required.
 
 Disabled state required.
 
+Focus state required.
+
 ---
 
-# Inputs
+# Forms
 
-Rounded
+Use:
+
+React Hook Form
+
+Zod validation
 
 Clear labels
 
 Helper text
 
-Validation message
+Validation messages
 
-Focus state
-
-Accessible
+Inputs should feel spacious.
 
 ---
 
 # Tables
 
-Minimal borders
+Use tables only when necessary.
 
-Hover effect
+Features:
 
 Pagination
 
@@ -484,31 +519,29 @@ Filtering
 
 Search
 
-Sticky header
+Sticky Header
+
+Avoid large dense tables.
 
 ---
 
-# Search
+# Search Experience
 
-Global search always visible.
+Global search should always be available.
 
 Support natural language.
 
-Example:
+Examples:
 
 Show parking complaints.
 
 Show today's critical reviews.
 
+Summarize reviews mentioning staff.
+
 ---
 
 # Charts
-
-Minimal
-
-Readable
-
-No unnecessary colors.
 
 Use:
 
@@ -520,11 +553,19 @@ Area
 
 Donut
 
+Avoid pie charts unless necessary.
+
+Keep charts clean.
+
+Minimal grid lines.
+
+Meaningful colors only.
+
 ---
 
 # Empty States
 
-Every empty page should educate the user.
+Every empty state should educate the user.
 
 Example
 
@@ -532,15 +573,17 @@ Example
 
 Connect your Google Business Profile to start syncing reviews."
 
-Provide a clear CTA.
+Always include a primary action.
 
 ---
 
 # Loading States
 
-Always use skeleton loaders.
+Prefer skeleton loaders.
 
-Avoid spinners when possible.
+Avoid blocking spinners.
+
+Use optimistic UI updates whenever appropriate.
 
 ---
 
@@ -548,63 +591,87 @@ Avoid spinners when possible.
 
 Small
 
-Non-intrusive
+Non-blocking
 
 Dismissible
 
-Never interrupt workflow.
+Grouped when possible
+
+Avoid interrupting user flow.
 
 ---
 
 # Dialogs
 
-Clean
-
 Simple
+
+Focused
 
 One primary action
 
 One secondary action
 
-Never overload dialogs.
+Avoid lengthy forms inside dialogs.
 
 ---
 
 # Mobile Experience
 
-Responsive
+Mobile First Design
 
-Touch friendly
+# Mobile UX Principles
 
-Bottom spacing
+Design for thumb navigation.
 
-Large tap targets
+Bottom navigation should be used instead of a sidebar.
 
-Collapsible sidebar
+Minimum touch target: 44px.
 
----
+Cards should stack vertically.
+
+Actions should be reachable with one hand.
+
+Swipe gestures should be supported where appropriate.
+
+Avoid hover-only interactions.
+
+Avoid horizontal scrolling.
+
+The mobile experience is the primary design target.
 
 # Accessibility
 
-WCAG AA
+Follow WCAG AA.
+
+Support:
 
 Keyboard navigation
 
+Screen readers
+
 Visible focus states
-
-Screen reader friendly
-
-Proper color contrast
 
 Semantic HTML
 
+Proper labels
+
+High contrast
+
+Accessibility is mandatory.
+
 ---
 
-# Animations
-
-Subtle only.
+# Motion
 
 Use Framer Motion.
+
+Animations should be subtle.
+
+Duration
+
+150–250ms
+
+Use:
 
 Fade
 
@@ -612,51 +679,45 @@ Slide
 
 Scale
 
-Duration
-
-150–250ms
-
-Avoid flashy animations.
+Avoid flashy effects.
 
 ---
 
-# Component Library
+# Icons
 
-Use shadcn/ui whenever possible.
+Use Lucide React.
 
-Create reusable wrappers.
+Consistent sizes:
 
-Never duplicate components.
+16
 
----
+18
 
-# Design Tokens
+20
 
-All colors, spacing, typography, and radius should be centralized.
+24
 
-Never hardcode values inside components.
+Avoid mixing icon libraries.
 
 ---
 
 # AI Experience
 
-AI should feel like a helpful assistant.
+AI should feel like a business advisor.
 
 Never overwhelm users.
 
-Always summarize before showing details.
+Always explain:
 
-Use clear language.
+What happened
 
-Avoid technical jargon.
+Why it matters
 
-Every AI suggestion should include:
+Recommended action
 
-Why it matters.
+Confidence level
 
-Suggested action.
-
-Confidence level.
+AI should be confident but not overconfident.
 
 ---
 
@@ -672,30 +733,92 @@ Confident
 
 Simple
 
-Never robotic.
+Avoid technical jargon.
 
 ---
 
-# UX Rules
+# Responsive Breakpoints
 
-Every page should have one primary action.
+Mobile
 
-Never make users think.
+Tablet
+
+Laptop
+
+Desktop
+
+Ultra-wide
+
+Every page should be fully responsive.
+
+---
+
+# Component Standards
+
+Prefer:
+
+shadcn/ui
+
+Build reusable wrappers.
+
+Never duplicate components.
+
+Every component should:
+
+Be composable
+
+Be reusable
+
+Be documented
+
+---
+
+# Design Tokens
+
+All colors
+
+Spacing
+
+Typography
+
+Radius
+
+Animation
+
+Shadows
+
+Should be centralized.
+
+Never hardcode values throughout the project.
+
+---
+
+# User Experience Rules
+
+Every screen must answer:
+
+What happened?
+
+What requires my attention?
+
+What should I do next?
+
+Every click should feel intentional.
+
+Reduce cognitive load.
 
 Reduce clicks.
 
-Surface important information first.
+Prioritize clarity over density.
 
-Hide advanced options until needed.
+---
 
-Design for business owners, not developers.
+# Final Principle
 
-Every screen should answer:
+The UI should make business owners feel calm and in control.
 
-"What happened?"
+Repli should never feel like another complicated business dashboard.
 
-"What needs my attention?"
+It should feel like an intelligent assistant that quietly organizes everything and surfaces only what truly matters.
 
-"What should I do next?"
-
-If the user can understand a screen in under 10 seconds, the design is successful.
+If a first-time user can understand the dashboard in under 10 seconds, the design is successful.

@@ -1,167 +1,347 @@
 # Repli - Development Rules
 
-## Purpose
-
-This document defines the engineering standards for the Repli codebase.
-
-Every contributor (human or AI) must follow these rules.
-
-The goal is to keep the project scalable, maintainable, secure, and easy to understand.
+> These rules define how Repli should be developed.
+>
+> Every contributor, including AI assistants, must follow these guidelines.
 
 ---
 
-# General Principles
+# Core Principle
 
-- Always prioritize readability over cleverness.
-- Prefer simple solutions over complex ones.
-- Write production-ready code only.
-- Every line of code should have a purpose.
-- Never leave temporary or placeholder implementations in the main codebase.
-- Optimize for maintainability first, then performance.
+Write code for the next five years, not just today's feature.
+
+Every decision should improve:
+
+- Maintainability
+- Scalability
+- Readability
+- Developer Experience
+- User Experience
+
+Never sacrifice long-term quality for short-term speed.
 
 ---
 
 # Before Writing Code
 
-Always:
+Always perform these steps.
 
-1. Read PROJECT.md.
-2. Read ARCHITECTURE.md.
-3. Follow UI_GUIDELINES.md.
-4. Understand the existing codebase.
-5. Explain the implementation plan before coding.
+1. Read `CLAUDE.md`.
+2. Read `PROJECT.md`.
+3. Read `ARCHITECTURE.md`.
+4. Read `UI_GUIDELINES.md`.
+5. Understand the existing implementation.
+6. Explain your implementation plan.
+7. Identify risks or trade-offs.
 
-Never start coding without understanding the feature.
+Only then begin coding.
 
 ---
 
-# Feature Development Workflow
+# Development Workflow
 
 For every feature:
 
 1. Understand the business requirement.
-2. Explain the architecture.
-3. Explain database changes.
-4. Explain API changes.
-5. Explain UI changes.
-6. Implement backend.
-7. Implement frontend.
-8. Add validation.
-9. Handle errors.
-10. Test the feature.
-11. Update documentation if necessary.
+2. Explain the technical approach.
+3. Identify affected files.
+4. Explain database changes.
+5. Explain API changes.
+6. Explain UI changes.
+7. Implement the backend logic.
+8. Implement the frontend.
+9. Validate inputs.
+10. Handle errors.
+11. Test the feature.
+12. Update documentation if required.
 
 Never skip these steps.
 
 ---
 
-# Clean Architecture Rules
+# Product Mindset
 
-- Controllers must remain thin.
-- Business logic belongs in the Application layer.
-- Infrastructure must never leak into Domain.
-- Domain must not depend on Infrastructure.
-- Application must not directly depend on Entity Framework.
-- Always depend on abstractions.
+Always ask:
 
----
+Does this feature help business owners save time?
 
-# Backend Rules
+Does it reduce manual work?
 
-- Use dependency injection everywhere.
-- Prefer constructor injection.
-- Use async methods for all I/O operations.
-- Never block threads.
-- Never expose Entity Framework entities directly.
-- Always use DTOs.
-- Keep methods small and focused.
-- Avoid large service classes.
+Does it improve customer experience?
+
+Does it align with Repli's mission?
+
+If not, reconsider the implementation.
 
 ---
 
-# Frontend Rules
+# Architecture Rules
 
-- Build reusable components.
-- Keep components focused on one responsibility.
-- Avoid duplicate UI.
-- Prefer composition over deeply nested components.
-- Use TypeScript strictly.
-- Do not use `any` unless absolutely unavoidable.
-- Use React Query for server state.
-- Use React Hook Form with Zod for forms.
-- Keep pages thin; move logic into feature modules and hooks.
+Business logic must never exist inside:
+
+- React Components
+- Pages
+- Route Handlers
+
+Business logic belongs inside:
+
+```text
+server/services/
+```
+
+Components display data.
+
+Services perform work.
+
+Keep responsibilities separate.
 
 ---
 
-# Naming Conventions
+# Next.js Rules
 
-Use meaningful names.
+Use:
 
-Examples:
+- App Router
+- Server Components by default
+- Client Components only when necessary
+- Server Actions where appropriate
+- Route Handlers only when needed
 
-Good:
+Prefer server-side rendering whenever possible.
 
-- ReviewAnalysisService
-- NotificationScheduler
-- BusinessSettings
+Minimize JavaScript sent to the browser.
+
+---
+
+# React Rules
+
+Components should be:
+
+Small
+
+Reusable
+
+Composable
+
+Easy to understand
+
+Avoid components larger than approximately 200 lines whenever practical.
+
+Split large components into smaller ones.
+
+---
+
+# TypeScript Rules
+
+Strict Mode enabled.
+
+Never disable strict typing.
 
 Avoid:
 
-- Helper
-- Util
-- Temp
-- DataManager
-- Misc
+```ts
+any;
+```
 
-Names should describe intent.
+Prefer:
+
+- interfaces
+- types
+- generics
+- utility types
+
+Type safety is mandatory.
+
+---
+
+# Component Rules
+
+Never duplicate UI.
+
+If a component is reusable:
+
+Move it to:
+
+```text
+components/
+```
+
+If it belongs to one feature only:
+
+Keep it inside:
+
+```text
+features/
+```
+
+---
+
+# Feature Organization
+
+Every feature owns its own code.
+
+Example
+
+```text
+features/reviews/
+
+components/
+
+hooks/
+
+services/
+
+types/
+
+actions/
+
+validation/
+
+```
+
+Avoid giant shared folders.
 
 ---
 
 # API Rules
 
-- Version every API.
-- Return consistent response shapes.
-- Validate every request.
-- Return appropriate HTTP status codes.
-- Document endpoints.
+Every API must:
+
+Validate input.
+
+Return consistent responses.
+
+Handle errors gracefully.
+
+Use appropriate HTTP status codes.
+
+Never expose internal implementation details.
+
+---
+
+# Validation
+
+Use Zod.
+
+Validate:
+
+Forms
+
+Server Actions
+
+API Routes
+
+Environment Variables
+
+Never trust client input.
+
+---
+
+# Authentication
+
+Authentication must be handled centrally.
+
+Never duplicate authentication logic.
+
+Protect every private route.
+
+Protect every Server Action.
+
+Protect every Route Handler.
 
 ---
 
 # Database Rules
 
-- Use migrations.
-- Never modify production data manually.
-- Add indexes where appropriate.
-- Normalize data where practical.
-- Keep relationships explicit.
-- Audit important changes.
+Use Prisma.
+
+Never write raw SQL unless absolutely necessary.
+
+Use migrations.
+
+Never manually edit production data.
+
+Index frequently queried columns.
+
+Keep relationships explicit.
 
 ---
 
-# AI Integration Rules
+# AI Rules
 
-Never couple the application directly to a single AI provider.
+Never call OpenAI directly from components.
 
-Always code against an interface.
+All AI operations should go through:
 
-Support changing providers without rewriting business logic.
+```text
+server/ai/
+```
+
+Create a provider abstraction.
+
+Future providers should be replaceable.
+
+Supported providers:
+
+OpenAI
+
+Anthropic
+
+Gemini
+
+Azure OpenAI
+
+---
+
+# Prompt Rules
 
 Store prompts centrally.
 
-Log AI failures.
+Never hardcode prompts across the project.
 
-Implement retries where appropriate.
+Version important prompts.
 
-Track token usage and latency.
+Prompts are part of the application.
+
+Treat them as code.
+
+---
+
+# Google API Rules
+
+Keep Google Business Profile logic isolated.
+
+Example
+
+```text
+server/google/
+```
+
+Services
+
+GoogleAuthService
+
+GoogleReviewService
+
+GoogleReplyService
+
+GoogleBusinessService
+
+Never mix Google logic into unrelated modules.
 
 ---
 
 # Error Handling
 
-- Use global exception handling.
-- Log every unexpected exception.
-- Show user-friendly messages.
-- Never expose stack traces to users.
+Never swallow errors.
+
+Log unexpected failures.
+
+Return meaningful error messages.
+
+Protect sensitive information.
+
+Users should never see stack traces.
 
 ---
 
@@ -169,127 +349,269 @@ Track token usage and latency.
 
 Log:
 
-- Errors
-- Warnings
-- Authentication events
-- External API failures
-- Background job failures
-- Performance issues
+Authentication
 
-Avoid logging sensitive information.
+AI requests
 
----
+Google API requests
 
-# Security
+Background jobs
 
-- Validate all input.
-- Sanitize user input where required.
-- Store secrets in environment variables or secure vaults.
-- Never commit secrets.
-- Use HTTPS.
-- Encrypt sensitive data.
-- Apply least-privilege access.
+Errors
+
+Warnings
+
+Performance metrics
+
+Avoid logging sensitive data.
 
 ---
 
 # Performance
 
-- Use pagination for large lists.
-- Cache expensive operations.
-- Avoid unnecessary API calls.
-- Optimize database queries.
-- Use background jobs for long-running work.
+Optimize:
+
+Database queries
+
+API calls
+
+Client bundles
+
+Images
+
+Caching
+
+Rendering
+
+Avoid premature optimization.
+
+Measure before optimizing.
+
+---
+
+# State Management
+
+Use:
+
+TanStack Query
+
+for server state.
+
+React state
+
+for local UI.
+
+Avoid unnecessary global state.
+
+---
+
+# Styling Rules
+
+Use:
+
+Tailwind CSS
+
+shadcn/ui
+
+Never create multiple button styles.
+
+Never duplicate spacing rules.
+
+Use design tokens.
+
+---
+
+# Accessibility
+
+Every feature must support:
+
+Keyboard navigation
+
+Visible focus states
+
+Screen readers
+
+Proper labels
+
+Color contrast
+
+Accessibility is not optional.
 
 ---
 
 # Testing
 
-Every feature should include appropriate tests.
+Business-critical features require tests.
 
-Backend:
+Unit Tests
 
-- Unit tests
-- Integration tests
+Vitest
 
-Frontend:
+UI Tests
 
-- Component tests
-- End-to-end tests for critical flows
+React Testing Library
 
-Fix failing tests before adding new features.
+E2E
+
+Playwright
+
+Fix broken tests before adding new functionality.
 
 ---
 
-# Git Workflow
+# Git Rules
 
-Make small, focused commits.
+Keep commits small.
 
-Examples:
+One feature per commit.
 
-- Add Google OAuth login
-- Implement AI review analysis
-- Create dashboard widgets
+Write descriptive commit messages.
 
-Avoid large, unrelated commits.
-
-Write clear commit messages.
+Avoid unrelated changes.
 
 ---
 
 # Documentation
 
-Keep documentation up to date.
+Whenever architecture changes:
 
-If architecture changes, update ARCHITECTURE.md.
+Update documentation.
 
-If the UI changes significantly, update UI_GUIDELINES.md.
+Whenever UI changes significantly:
 
-If the product vision changes, update PROJECT.md.
+Update UI guidelines.
+
+Whenever product behavior changes:
+
+Update PROJECT.md.
+
+Documentation is part of the product.
 
 ---
 
 # Code Review Checklist
 
-Before considering a feature complete, verify:
+Before considering work complete:
 
-- Is the code readable?
-- Does it follow Clean Architecture?
-- Is it secure?
-- Is it testable?
-- Is it reusable?
-- Is it documented?
-- Does it handle errors?
-- Does it perform well?
-- Does it match the UI guidelines?
+✓ Is the code readable?
+
+✓ Is it reusable?
+
+✓ Does it follow the architecture?
+
+✓ Is it properly typed?
+
+✓ Is validation implemented?
+
+✓ Are errors handled?
+
+✓ Is the UI consistent?
+
+✓ Are unnecessary dependencies avoided?
+
+✓ Is the feature documented if needed?
 
 ---
 
 # AI Coding Instructions
 
-When using AI to generate code:
+Before generating code:
 
-- Read the project documentation first.
-- Follow existing coding conventions.
-- Do not rewrite working code unless necessary.
-- Explain trade-offs when multiple approaches exist.
-- Generate production-ready code only.
-- Keep changes minimal and focused.
-- Preserve backward compatibility where possible.
+Read the project documentation.
+
+Understand the existing implementation.
+
+Explain your plan.
+
+If multiple solutions exist:
+
+Present options.
+
+Recommend one.
+
+Explain why.
+
+Do not generate code blindly.
 
 ---
 
-# Product Mindset
+# Refactoring Rules
 
-Always think like a product engineer, not just a programmer.
+Do not rewrite working code unless there is a clear benefit.
 
-Every feature should answer:
+If refactoring:
 
-- Does this solve a real customer problem?
-- Is it easy to use?
-- Can it scale?
-- Will it be maintainable in one year?
+Explain:
 
-Prefer long-term quality over short-term speed.
+Why
+
+Benefits
+
+Risks
+
+Expected outcome
+
+Minimize unnecessary changes.
+
+---
+
+# Security Rules
+
+Never commit secrets.
+
+Validate all inputs.
+
+Use environment variables.
+
+Protect against:
+
+XSS
+
+CSRF
+
+SQL Injection
+
+Rate-limit public APIs.
+
+Follow secure defaults.
+
+---
+
+# Performance Guidelines
+
+Prefer:
+
+Server Components
+
+Streaming
+
+Pagination
+
+Optimistic updates
+
+Code splitting
+
+Lazy loading
+
+Avoid unnecessary client-side rendering.
+
+---
+
+# User Experience Rules
+
+Every screen should answer:
+
+What happened?
+
+What requires my attention?
+
+What should I do next?
+
+Never overwhelm users.
+
+Reduce clicks whenever possible.
+
+Hide advanced options until needed.
 
 ---
 
@@ -297,21 +619,36 @@ Prefer long-term quality over short-term speed.
 
 A feature is complete only when:
 
-- Business requirement is met.
-- Code follows architecture.
-- UI matches design guidelines.
-- Validation is implemented.
-- Errors are handled.
-- Tests pass.
-- Documentation is updated if needed.
-- Code is production-ready.
+✓ Requirements implemented
+
+✓ Architecture followed
+
+✓ Validation complete
+
+✓ Errors handled
+
+✓ UI reviewed
+
+✓ Responsive
+
+✓ Accessible
+
+✓ Tested
+
+✓ Documentation updated (if needed)
+
+✓ Production ready
 
 ---
 
 # Final Principle
 
-Every change should make Repli better.
+Claude Code should behave like a senior software engineer, not a code generator.
 
-Write code that your future self—and your teammates—will enjoy maintaining.
+Think before coding.
 
-Build Repli as if it will serve millions of businesses worldwide.
+Explain before implementing.
+
+Optimize for long-term maintainability.
+
+Build Repli as if it will become the leading AI-powered reputation management platform for small and medium-sized businesses.
